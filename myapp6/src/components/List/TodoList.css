@@ -1,0 +1,153 @@
+.todo-page {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 80px;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 16px;
+    font-family: Calibri, "Segoe UI", sans-serif;
+    color: #22b14c;
+    background: #fff;
+    min-height: 100vh;
+    box-sizing: border-box;
+}
+
+.todo-page * {
+    box-sizing: border-box;
+}
+
+.todo-app {
+    width: 100%;
+    max-width: 370px;
+}
+
+.todo-form {
+    display: flex;
+}
+
+.todo-form input {
+    flex: 1;
+    min-width: 0;
+    border: 5px solid #000;
+    padding: 8px 12px;
+    font: inherit;
+    font-size: 18px;
+    color: #22b14c;
+    background: #fff;
+}
+
+.todo-form button {
+    width: 87px;
+    border: 5px solid #22b14c;
+    background: #fff;
+    color: #22b14c;
+    font: inherit;
+    cursor: pointer;
+}
+
+.todo-list {
+    list-style: none;
+    margin: 0;
+    padding: 14px 10px;
+    border: 5px solid #000;
+    height: 400px;
+    overflow-y: auto;
+}
+
+.todo-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border: 5px solid #c8bfe7;
+    border-radius: 16px;
+    padding: 8px 12px;
+    margin-bottom: 20px;
+}
+
+.todo-text {
+    flex: 1;
+    text-align: center;
+    font-size: 24px;
+    overflow-wrap: anywhere;
+}
+
+.todo-text.done {
+    text-decoration: line-through;
+}
+
+.todo-check,
+.todo-remove {
+    flex-shrink: 0;
+    border-radius: 50%;
+    background: #fff;
+    cursor: pointer;
+    display: grid;
+    place-items: center;
+    padding: 0;
+    font-family: inherit;
+    font-weight: bold;
+}
+
+.todo-check {
+    width: 46px;
+    height: 46px;
+    border: 4px solid #22b14c;
+    color: #22b14c;
+    font-size: 26px;
+}
+
+.todo-remove {
+    width: 32px;
+    height: 32px;
+    border: 4px solid #ed1c24;
+    color: #000;
+    font-size: 24px;
+    line-height: 1;
+}
+
+.confirm {
+    width: 100%;
+    max-width: 295px;
+    border: 5px solid #ed1c24;
+    border-radius: 36px;
+    padding: 24px;
+    text-align: center;
+    color: #ed1c24;
+    font-weight: bold;
+}
+
+.confirm p {
+    margin: 0 0 24px;
+    overflow-wrap: anywhere;
+}
+
+.confirm div {
+    display: flex;
+    gap: 20px;
+}
+
+.confirm button {
+    border: 5px solid;
+    border-radius: 12px;
+    background: #fff;
+    padding: 8px 16px;
+    font: inherit;
+    font-size: 24px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.confirm .yes {
+    flex: 1;
+    color: #ed1c24;
+}
+
+.confirm .no {
+    color: #22b14c;
+}
+
+.todo-page button:focus-visible,
+.todo-page input:focus-visible {
+    outline: 3px solid #3f48cc;
+    outline-offset: 2px;
+}
