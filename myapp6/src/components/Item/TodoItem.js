@@ -1,7 +1,7 @@
 export default function TodoItem({ todo, onToggle, onRemove }) {
 
     const handleToggle = () => onToggle(todo.id);
-    
+
     const handleRemove = () => onRemove(todo.id);
 
     return (

@@ -11,16 +11,11 @@ export default function TodoForm({ onAdd }) {
         setText("");
     };
 
-    const handleTextChange = (e) => setText(e.target.value)
+    const handleTextChange = (e) => setText(e.target.value);
 
     return (
         <form className="todo-form" onSubmit={handleSubmit}>
-            <input
-                name="text"
-                value={text}
-                onChange={handleTextChange}
-                placeholder="New task..."
-            />
+            <input value={text} onChange={handleTextChange} placeholder="New task..." />
             <button type="submit">ADD</button>
         </form>
     );
